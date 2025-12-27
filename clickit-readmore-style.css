@@ -1,0 +1,35 @@
+.clickit-readmore-container {
+  margin: 15px 0;
+}
+
+.clickit-readmore-hidden {
+  display: none;
+}
+
+.clickit-readmore-toggle {
+  display: block;
+  width: fit-content;
+  margin: 10px 0;
+  padding: 5px 10px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: #0073aa;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  order: 1;
+  transition: background-color 0.2s ease;
+}
+
+.clickit-readmore-toggle:hover {
+  background-color: #005177;
+}
+
+.clickit-readmore-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.clickit-readmore-hidden {
+  order: 0;
+}
